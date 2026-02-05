@@ -1,0 +1,15 @@
+title: 싸피 공통 PJT
+description: 대전 B203 라고할때살걸 많관부
+remote_theme: just-the-docs/just-the-docs
+plugins:
+- jekyll-remote-theme
+url: https://ssafyoung.github.io
+baseurl: /ssafy-python
+aux_links:
+  ssafy-python on GitHub: https://github.com/ssafyoung/ssafy-python
+color_scheme: eggit_custom
+mermaid:
+  version: 9.1.3
+permalink: pretty
+search_enabled: true
+heading_anchors: true
